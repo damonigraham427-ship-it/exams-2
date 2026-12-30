@@ -1,7 +1,8 @@
-// Pamphlet for exams.html: four pages, one visible at a time.
+// Pamphlet for exams.html: three pages, one visible at a time.
 // Page 1: the clock countdowns only. Page 2: News feed
 // (EMT - Remaining Steps). Page 3: Date-Specific Tasks.
-// Page 4: Workout feed. The existing sections were moved
+// (The Workout feed page moved to the Workout Environment site.)
+// The existing sections were moved
 // into these pages in exams.html; their ids, links and storage keys
 // are unchanged, so the existing scripts keep working as before.
 // Page tabs sit in a fixed order; there are no reorder controls.
@@ -10,7 +11,7 @@
 // Reordering only changes the display/flipping order; no page's
 // content, title or number is changed.
 (function () {
-  var pages = [1, 2, 3, 4];
+  var pages = [1, 2, 3];
   var lastPage = pages[pages.length - 1];
   var current = 1;
   var ORDER_KEY = 'pamphlet-page-order';
