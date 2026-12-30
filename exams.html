@@ -14,6 +14,10 @@
 .pamphlet-prev, .pamphlet-next { padding: 0.55rem 0.9rem; font-size: 1rem; background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
 .pamphlet-prev:disabled, .pamphlet-next:disabled { opacity: 0.45; cursor: default; }
 .pamphlet-page[hidden] { display: none; }
+/* Site gate: only the two site portal buttons show until this site's own button is clicked. */
+#site-gate[hidden], #site-content[hidden] { display: none; }
+#site-gate { margin: 0 0 1rem; }
+.site-gate-btn { font-family: inherit; text-align: center; font-size: 1.3rem; text-decoration: none; }
 .pamphlet-page > h2 { text-align: center; } /* Page 4 countdowns: centered above the page-selection bar; shown only while Page 4 is current. */ #page4-counters { display: none; text-align: center; margin: 0.25rem 0 0.75rem; } main:has(.pamphlet-tab[data-pamphlet-page="4"][aria-current="page"]) #page4-counters { display: block; }
 .pocket-prep-door { text-decoration: none; box-sizing: border-box; }
 /* EMT news feed: one expandable tab, with expandable steps. */
@@ -71,6 +75,11 @@
 <main>
 <p><a href="exams.html">&larr; Exams</a></p>
 <h1>Exams</h1>
+<div id="site-gate" hidden>
+<button type="button" class="nav-card site-gate-btn" id="site-gate-self">Portfolio Site &mdash; Pages 1, 2, 3</button>
+<a class="nav-card site-gate-btn" href="https://damonigraham427-ship-it.github.io/exams/exams.html">Exam Site &mdash; Pages 4 and on</a>
+</div>
+<div id="site-content" hidden>
 <div id="page4-counters"><p id="cd0-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until Monday, December 7, 2026, 12:00 AM &mdash; <span id="cd0-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd1-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="cd1-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd2-line" style="font-weight:700;font-size:17px;margin:2px 0 0;">Until February 1, 2027 &mdash; <span id="cd2-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p id="cd-line" style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="cd-nums">&hellip;</span></p></div><nav class="pamphlet-nav" aria-label="Pamphlet pages">
 <button type="button" class="pamphlet-tab" data-pamphlet-page="1" aria-current="page">Page 1</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="2">Page 2</button>
@@ -533,7 +542,8 @@
 <a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/tier1.html">Tier 1<small>Pocket Prep</small></a>
 </section>
 
-  <section class="pamphlet-page" id="pamphlet-page-10" data-pamphlet-page="10" aria-label="RC Health Environment" hidden><h2>RC Health Environment</h2><p><a href="https://damonigraham427-ship-it.github.io/environments-hub/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">RC Health Environment</a></p></section></main>
+  <section class="pamphlet-page" id="pamphlet-page-10" data-pamphlet-page="10" aria-label="RC Health Environment" hidden><h2>RC Health Environment</h2><p><a href="https://damonigraham427-ship-it.github.io/environments-hub/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">RC Health Environment</a></p></section></div>
+</main>
 <script src="exams.js?v=30"></script>
 <script src="portal-pages.js?v=15"></script>
 <script src="portal.js?v=2"></script>
@@ -543,6 +553,7 @@
 <script src="sync.js?v=8"></script>
 <script src="pamphlet.js?v=9"></script>
 <script src="tab-installments.js?v=1"></script>
+<script src="site-gate.js?v=1" data-self="portfolio"></script>
 
 <script src="test-block.js?v=1"></script>
 <script>
