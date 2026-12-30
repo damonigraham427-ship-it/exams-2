@@ -19,7 +19,6 @@
 #site-gate { margin: 0 0 1rem; }
 .site-gate-btn { font-family: inherit; text-align: center; font-size: 1.3rem; text-decoration: none; }
 .pamphlet-page > h2 { text-align: center; }
-.pocket-prep-door { text-decoration: none; box-sizing: border-box; }
 /* EMT news feed: one expandable tab, with expandable steps. */
 .emt-tab { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(15, 23, 42, .15); padding: 1rem 1.1rem; margin: 0.9rem 0; }
 .emt-tab > summary, .emt-step > summary { cursor: pointer; font-weight: 700; list-style: none; }
@@ -85,20 +84,17 @@
 <button type="button" class="pamphlet-tab" data-pamphlet-page="1" aria-current="page">Page 1</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="2">Page 2</button>
 <button type="button" class="pamphlet-tab" data-pamphlet-page="3">Page 3</button>
-<button type="button" class="pamphlet-tab" data-pamphlet-page="4">Page 4</button>
-<button type="button" class="pamphlet-tab" data-pamphlet-page="5">Page 5</button>
-<button type="button" class="pamphlet-tab" data-pamphlet-page="6">Page 6</button>
-
-
-
-  <button type="button" class="pamphlet-tab" data-pamphlet-page="10">RC Health Environment</button>      
+<button type="button" class="pamphlet-tab" data-pamphlet-page="4">Page 4</button>      
          
 <button type="button" class="pamphlet-prev" id="pamphlet-prev">&larr; Previous</button>
 <button type="button" class="pamphlet-next" id="pamphlet-next">Next &rarr;</button>
 </nav>
-<section class="pamphlet-page" id="pamphlet-page-1" data-pamphlet-page="1" aria-label="Page 1: News feed">
-<h2>News feed</h2>
+<section class="pamphlet-page" id="pamphlet-page-1" data-pamphlet-page="1" aria-label="Page 1: Countdowns">
 <div class="page-counters" style="text-align:center;"><p style="font-weight:700;font-size:17px;margin:2px 0 0;">Until January 1, 2027 &mdash; <span id="p1cd1-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p style="font-weight:700;font-size:17px;margin:2px 0 0;">Until February 1, 2027 &mdash; <span id="p1cdf-nums">&hellip;</span></p><p style="margin:0 0 2px;">&nbsp;</p><p style="font-weight:700;font-size:17px;margin:2px 0 10px;">Until March 1, 2027 &mdash; <span id="p1cd-nums">&hellip;</span></p></div>
+</section>
+<section class="pamphlet-page" id="pamphlet-page-2" data-pamphlet-page="2" aria-label="Page 2: News feed" hidden>
+<h2>News feed</h2>
+
 <details class="emt-tab" id="emt-tab">
 <summary><span class="plus">+</span> EMT &mdash; Remaining Steps</summary>
 <details class="emt-step">
@@ -434,7 +430,7 @@
 </details>
 </details>
 </section>
-<section class="pamphlet-page" id="pamphlet-page-2" data-pamphlet-page="2" aria-label="Page 2: Date-Specific Tasks" hidden>
+<section class="pamphlet-page" id="pamphlet-page-3" data-pamphlet-page="3" aria-label="Page 3: Date-Specific Tasks" hidden>
 <h2>Date-Specific Tasks</h2>
 <details class="emt-step">
   <summary><span class="plus">+</span> AHA BLS Certification</summary>
@@ -448,62 +444,12 @@
   </ul>
 </details>
 </section>
-<section class="pamphlet-page" id="pamphlet-page-3" data-pamphlet-page="3" aria-label="Page 3: Workout feed" hidden>
+<section class="pamphlet-page" id="pamphlet-page-4" data-pamphlet-page="4" aria-label="Page 4: Workout feed" hidden>
 <h2>Workout feed</h2>
 <section id="pending-box" hidden></section>
 <section id="workout-book-box" hidden></section>
 </section>
-<section class="pamphlet-page" id="pamphlet-page-4" data-pamphlet-page="4" aria-label="Page 4: Portal selection" hidden>
-<h2>Portal selection</h2>
-<section id="portal-notepad-box" style="margin:6px 0 14px;"></section>
-<nav id="crumb-nav">
-<button id="back-btn" class="back-btn" hidden></button>
-<p id="crumb" class="crumb">Exams</p>
-</nav>
-<p id="cat-links" hidden></p>
-<section id="level-categories"></section>
-<section id="level-chapters" hidden></section>
-<section id="level-exams" hidden>
-<div id="exam-cards"></div>
-<p id="empty" hidden>No exams yet.</p>
-</section>
-<section id="checklist-box" hidden>
-<h2>Checklist notepad</h2>
-<ul id="cl-list" style="text-align:left"></ul>
-<p id="cl-empty" hidden>Notepad is empty. Add a note below.</p>
-<p class="cl-add"><input id="cl-input" placeholder="Write a note&hellip;" maxlength="200"> <button id="cl-add-btn">Add</button></p>
-</section>
-<section id="portal-box" hidden></section>
-<section id="inventory-box" hidden>
-<h2>Drive Inventory</h2>
-<p><a href="https://docs.google.com/spreadsheets/d/1Rr9L8V3Hk4Rq2aP9p9U0sO7LQy0u7KXgJ9WkQKZg0" target="_blank" rel="noopener">Open Drive Inventory</a></p>
-</section>
-</section>
-<section class="pamphlet-page" id="pamphlet-page-5" data-pamphlet-page="5" aria-label="Page 5: Pocket Prep" hidden>
-<h2>Pocket Prep</h2>
-<a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://damonigraham427-ship-it.github.io/nremt2/index.html">NREMT 1<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b91c1c" href="https://damonigraham427-ship-it.github.io/nremt2/nremt-2.html">NREMT 2<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#047857" href="https://damonigraham427-ship-it.github.io/nremt2/nremt-3.html">NREMT 3<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b45309" href="https://damonigraham427-ship-it.github.io/nremt2/skill-drills.html">Skill Drills<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/skill-evaluation-sheets.html">Skill Evaluation Sheets<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#0e7490" href="https://damonigraham427-ship-it.github.io/nremt2/skills-mcq.html">Skills MCQ<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://damonigraham427-ship-it.github.io/nremt2/my-mcq.html">My MCQ<small>Pocket Prep</small></a>
-</section>
-<section class="pamphlet-page" id="pamphlet-page-6" data-pamphlet-page="6" aria-label="Page 6: Pocket Prep" hidden>
-<h2>Pocket Prep</h2>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b91c1c" href="https://damonigraham427-ship-it.github.io/nremt2/scene-size-up.html">1 Scene<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#047857" href="https://damonigraham427-ship-it.github.io/nremt2/primary-assessment.html">2 Primary<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b45309" href="https://damonigraham427-ship-it.github.io/nremt2/secondary-assessment.html">3 Secondary<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/airway.html">4 Airway<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#0e7490" href="https://damonigraham427-ship-it.github.io/nremt2/cardiology.html">5 Cardiology<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#2563eb" href="https://damonigraham427-ship-it.github.io/nremt2/medical-emergencies.html">6 Medical<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b91c1c" href="https://damonigraham427-ship-it.github.io/nremt2/trauma.html">7 Trauma<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#047857" href="https://damonigraham427-ship-it.github.io/nremt2/obgyn-peds.html">8 OB/Peds<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#b45309" href="https://damonigraham427-ship-it.github.io/nremt2/operations.html">9 Operations<small>Pocket Prep</small></a>
-<a class="nav-card pocket-prep-door" style="border-top-color:#6d28d9" href="https://damonigraham427-ship-it.github.io/nremt2/tier1.html">Tier 1<small>Pocket Prep</small></a>
-</section>
-
-  <section class="pamphlet-page" id="pamphlet-page-10" data-pamphlet-page="10" aria-label="RC Health Environment" hidden><h2>RC Health Environment</h2><p><a href="https://damonigraham427-ship-it.github.io/environments-hub/" style="display:inline-block;padding:.7rem 1.2rem;border:2px solid #111827;border-radius:8px;background:#fff;color:#0f172a;font-weight:700;text-decoration:none">RC Health Environment</a></p></section></div>
+</div>
 </main>
 <script src="exams.js?v=30"></script>
 <script src="portal-pages.js?v=15"></script>
@@ -512,7 +458,7 @@
 <script src="workout-book.js?v=4"></script>
 <script src="portal-notepad.js?v=1"></script>
 <script src="sync.js?v=9"></script>
-<script src="pamphlet.js?v=10"></script>
+<script src="pamphlet.js?v=11"></script>
 <script src="tab-installments.js?v=1"></script>
 <script src="site-gate.js?v=4" data-self="portfolio"></script>
 
